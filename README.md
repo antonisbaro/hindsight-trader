@@ -85,8 +85,8 @@ The `results` folder contains the generated transaction logs and valuation chart
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/antonisbaro/Algorithmic-Trading-Time-Travel.git
-    cd Algorithmic-Trading-Time-Travel
+    git clone https://github.com/antonisbaro/hindsight-trader
+    cd hindsight-trader
     ```
 
 2.  **Set up a virtual environment (recommended):**
